@@ -1,0 +1,26 @@
+% Lab 1B - Routing
+% Kathmandu to Pokhara
+
+% Road connections
+road(kathmandu, naubise).
+road(naubise, galchi).
+road(galchi, malekhu).
+road(malekhu, mugling).
+road(mugling, damauli).
+road(damauli, pokhara).
+
+% Bidirectional connection
+connected(X, Y) :- road(X, Y).
+connected(X, Y) :- road(Y, X).
+
+% Routing rule
+route(Start, Goal, Path) :-
+    find_route(Start, Goal, [Start], ReversePath),
+    reverse(ReversePath, Path).
+
+find_route(Goal, Goal, Visited, Visited).
+
+find_route(Current, Goal, Visited, Path) :-
+    connected(Current, Next),
+    \+ member(Next, Visited),
+    find_route(Next, Goal, [Next|Visited], Path).
