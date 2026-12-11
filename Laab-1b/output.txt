@@ -1,0 +1,65 @@
+% 1. FAMILY TREE
+% Query: male(hari).
+% Output: true.
+
+% Query: female(maya).
+% Output: true.
+
+% Query: father(hari, ram).
+% Output: true.
+
+% Query: mother(sita, aayush).
+% Output: true.
+
+% Query: parent(hari, ram).
+% Output: true.
+
+% Query: grandparent(hari, aayush).
+% Output: true.
+
+% Query: grandparent(maya, anisha).
+% Output: true.
+
+% Query: sibling(ram, gita).
+% Output: true.
+
+% Query: sibling(aayush, anisha).
+% Output: true.
+
+% Query: sibling(ram, aayush).
+% Output: false.
+
+% 2. GRAPH SEARCH
+% Koteshwor to Nepal Engineering College
+% Query: path(koteshwor, nepal_engineering_college, X).
+
+% Output:
+%  [koteshwor,
+%      jadibuti,
+%      lokanthali,
+%      suryabinayak,
+%      jagati,
+%      kamalbinayak,
+%      changunarayan,
+%      nepal_engineering_college].
+
+
+% Query: path(koteshwor, nepal_engineering_college, X).
+% Output: A path is found successfully.
+
+% 3. ROUTING
+% Kathmandu to Pokhara
+
+% Query: route(kathmandu, pokhara, X).
+% Output:
+% [kathmandu,
+%      naubise,
+%      galchi,
+%      malekhu,
+%      mugling,
+%      damauli,
+%      pokhara].
+
+
+% Query: route(kathmandu, pokhara, X).
+% Output: A route is found successfully.
