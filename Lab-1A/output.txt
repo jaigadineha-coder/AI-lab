@@ -1,0 +1,101 @@
+% KB1 Queries/output: 
+% ?- patient(amit).
+% true.
+
+% ?- patient(rahul).
+% true.
+
+% ?- doctor(dr_ram).
+% true.
+
+% ?- treats(dr_ram, amit).
+% true.
+
+% ?- has_cough(amit).
+% false.
+
+% ?- hospital(nepal_medical).
+% true.
+     
+% KB2 Queries/output: 
+% ?- patient(amit).
+% true.
+
+% ?- has_fever(amit).
+% true.
+
+% ?- needs_checkup(amit).
+% true.
+
+% ?- requires_doctor(amit).
+% true.
+
+% ?- should_visit_hospital(amit).
+% true.
+
+% ?- needs_checkup(sita).
+% false.
+
+% KB3 Queries/output: 
+% ?- has_fever(amit).
+% true.
+
+% ?- has_cough(amit).
+% true.
+
+% ?- needs_checkup(amit).
+% true.
+
+% ?- needs_checkup(sita).
+% true.
+
+% ?- needs_checkup(rahul).
+% false.
+
+% KB4 Queries/output: 
+% ?- patient(amit).
+% true.
+
+% ?- patient(yogita).
+% true.
+
+% ?- doctor(dr_ram).
+% true.
+
+% ?- treats(dr_ram, amit).
+% true.
+
+% ?- treats(dr_maya, yogita).
+% false.
+
+% ?- works_at(dr_ram, city_hospital).
+% true.
+
+% KB5 Queries/output: 
+% ?- works_in(dr_ram, cardiology).
+% true.
+
+% ?- works_in(dr_maya, cardiology).
+% true.
+
+% ?- colleague(dr_ram, dr_maya).
+% true.
+
+% ?- colleague(dr_sita, dr_amit).
+% true.
+
+% ?- colleague(dr_ram, dr_sita).
+% false.
+
+% ?- colleague(dr_ram, dr_ram).
+% true.
+
+
+     
+
+
+​
+​
+​
+​
+​
